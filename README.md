@@ -8,18 +8,10 @@ Features
 - Set a daily study goal and view progress toward it
 - Clear all sessions
   
-Technologies Used
-- Java
-- Java AWT
-- ArrayList
-- CardLayout
   
 Project Structure
 - StudyTracker.java – Stores study session data and provides the tracker and summary screens.
+
   
-How to Run
-1. Open the project in IntelliJ IDEA.
-2. Run the StudyTracker.java file.
-   
 devlop by
 satakshi kumari
